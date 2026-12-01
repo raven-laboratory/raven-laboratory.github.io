@@ -36,6 +36,12 @@ _This archive is updated weekly with the topics covered and relevant resources._
 | Sep 24, 2026 | Acadia (Zeta) | Graph Visits | [Slides](../files/cpscp/cscp-traversal.pdf) | Riccardo Maso |
 | Oct 12, 2026 | Acadia (Zeta) | Minimum Spanning Trees | | Davide Cologni |
 | Oct 19, 2026 | Acadia (Zeta) | Programming Contest | | |
+| Oct 26, 2026 | Acadia (Zeta) | Programming Contest | | |
+| Nov 11, 2026 | Sala Riunione B | Programming Contest | | |
+| Nov 18, 2026 | Acadia (Zeta) | Minimum Spanning Trees II | | |
+| Nov 25, 2026 | Acadia (Zeta) | Programming Contest | | |
+| Dec 2, 2026 | Acadia (Zeta) | Minimum Spanning Tree Problems | | |
+
 
 ### Summer Semester 2026
 
