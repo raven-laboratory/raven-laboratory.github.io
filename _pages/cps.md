@@ -40,7 +40,7 @@ _This archive is updated weekly with the topics covered and relevant resources._
 | Nov 11, 2026 | Sala Riunione B | Programming Contest | | |
 | Nov 18, 2026 | Acadia (Zeta) | Minimum Spanning Trees II | | |
 | Nov 25, 2026 | Acadia (Zeta) | Programming Contest | | |
-| Dec 2, 2026 | Acadia (Zeta) | Minimum Spanning Tree Problems | | |
+| Dec 2, 2026 | Acadia (Zeta) | Minimum Spanning Trees Problems | | |
 
 
 ### Summer Semester 2026
