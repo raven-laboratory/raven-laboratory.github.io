@@ -40,7 +40,7 @@ _This archive is updated weekly with the topics covered and relevant resources._
 | Nov 11, 2026 | Sala Riunione B | Programming Contest | [Problem](https://open.kattis.com/problems/lawnmower) | Ruben Becker, Davide Cologni, Riccardo Maso |
 | Nov 18, 2026 | Acadia (Zeta) | Minimum Spanning Trees Problems | [Problem](https://open.kattis.com/problems/cats) | Ruben Becker |
 | Nov 25, 2026 | Acadia (Zeta) | Minimum Spanning Trees Problems | [Problem](https://open.kattis.com/problems/landline) | Ruben Becker, Riccardo Maso|
-| Dec 2, 2026 | Acadia (Zeta) | Advent of Code I | [Problem 1](https://adventofcode.com/2026/day/1), [Problem 2](https://adventofcode.com/2026/day/2) | Ruben Becker, Davide Cologni, Riccardo Maso |
+| Dec 2, 2026 | Acadia (Zeta) | Advent of Code I | [Problem 1](https://adventofcode.com/2026/day/1), [Problem 2](https://adventofcode.com/2026/day/2) | Ruben Becker, Alessio Campanelli, Davide Cologni, Riccardo Maso |
 
 
 ### Summer Semester 2026
