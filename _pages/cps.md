@@ -35,12 +35,12 @@ _This archive is updated weekly with the topics covered and relevant resources._
 | Sep 17, 2026 | Acadia (Zeta) | Dynamic Programming | [Slides](../files/cpscp/dp_slides.pdf) | Ruben Becker |
 | Sep 24, 2026 | Acadia (Zeta) | Graph Visits | [Slides](../files/cpscp/cscp-traversal.pdf) | Riccardo Maso |
 | Oct 12, 2026 | Acadia (Zeta) | Minimum Spanning Trees | | Davide Cologni |
-| Oct 19, 2026 | Acadia (Zeta) | Programming Contest | [Problem 1](https://open.kattis.com/problems/dominoes2) [Problem 2](https://open.kattis.com/problems/spiderman) | Davide Cologni, Riccardo Maso |
+| Oct 19, 2026 | Acadia (Zeta) | Programming Contest | [Problem 1](https://open.kattis.com/problems/dominoes2), [Problem 2](https://open.kattis.com/problems/spiderman) | Davide Cologni, Riccardo Maso |
 | Oct 26, 2026 | Acadia (Zeta) | Programming Contest | [Problem](https://open.kattis.com/problems/arcticnetwork) | Davide Cologni, Riccardo Maso |
 | Nov 11, 2026 | Sala Riunione B | Programming Contest | [Problem](https://open.kattis.com/problems/lawnmower) | Ruben Becker, Davide Cologni, Riccardo Maso |
 | Nov 18, 2026 | Acadia (Zeta) | Minimum Spanning Trees Problems | [Problem](https://open.kattis.com/problems/cats) | Ruben Becker |
 | Nov 25, 2026 | Acadia (Zeta) | Minimum Spanning Trees Problems | [Problem](https://open.kattis.com/problems/landline) | Ruben Becker, Riccardo Maso|
-| Dec 2, 2026 | Acadia (Zeta) | Advent of Code I | [Problem 1](https://adventofcode.com/2026/day/1) [Problem 2](https://adventofcode.com/2026/day/2) | Ruben Becker, Davide Cologni, Riccardo Maso |
+| Dec 2, 2026 | Acadia (Zeta) | Advent of Code I | [Problem 1](https://adventofcode.com/2026/day/1), [Problem 2](https://adventofcode.com/2026/day/2) | Ruben Becker, Davide Cologni, Riccardo Maso |
 
 
 ### Summer Semester 2026
@@ -51,10 +51,10 @@ _This archive is updated weekly with the topics covered and relevant resources._
 | | | Linked Data Structures | [Slides](../files/cpscp/cpscp1-LDS.pdf) | Alessio Campanelli |
 | May 14, 2026 | B (Zeta) | Heaps and Priority Queues | [Slides](../files/cpscp/cpscp2-heaps.pdf) | Ruben Becker |
 | May 21, 2026 | B (Zeta) | Union-Find Data Structure | [Slides](../files/cpscp/cpscp3-UF.pdf) | Davide Cologni |
-| May 28, 2026 | B (Zeta) | Programming Contest | | Riccardo Maso |
+| May 28, 2026 | B (Zeta) | Programming Contest | [Problems](https://open.kattis.com/contests/jqmu4b/problems) | Riccardo Maso |
 | Jun 4, 2026 | B (Zeta) | Complete Search | [Slides](../files/cpscp/complete_search.pdf) | Ruben Becker |
 | Jun 11, 2026 | C (Zeta) | Divide & Conquer | [Slides](../files/cpscp/divide_and_conquer.pdf) | Davide Cologni |
 | Jun 25, 2026 | Acadia (Zeta) | Greedy | [Slides](../files/cpscp/cpscp6-greedy.pdf) | Riccardo Maso |
-| Jul 2, 2026 | Acadia (Zeta) | Programming Contest | | Alessio Campanelli |
+| Jul 2, 2026 | Acadia (Zeta) | Programming Contest | [Problems](https://open.kattis.com/contests/r4ueso/problems) | Alessio Campanelli |
 
 
